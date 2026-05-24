@@ -1,0 +1,29 @@
+YOUR PERSONAL FILES HAVE BEEN ENCRYPTED!
+
+What happened?
+- Your personal documents, photos, videos have been encrypted
+- System files were NOT touched - your OS works fine
+- File extensions changed to .fuckfbi
+
+What was encrypted?
+✓ Documents, Photos, Videos, Music
+✓ Downloads, Desktop files
+✓ Databases, Archives, Projects
+
+What was NOT encrypted?
+✓ Windows system files
+✓ Program files
+✓ Executables and DLLs
+
+How to recover your files?
+1. Send email to: decrypt2024@protonmail.com
+2. Attach the file: decryption_key.fuckfbi
+3. Send 0.5 Bitcoin to: 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa
+4. You will receive decryption tool
+
+WARNING:
+- Do NOT modify encrypted files
+- Do NOT try to decrypt without our tool
+- You have 72 hours to pay
+
+Extension: .fuckfbi
