@@ -1,4 +1,4 @@
-# FUCKFBI — Indicators of Compromise
+# F***FBI — Indicators of Compromise
 
 **Author:** yankywilson
 **Date:** May 2026
