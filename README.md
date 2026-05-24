@@ -1,4 +1,4 @@
-# FUCKFBI — Go ransomware teardown
+# F****FBI — Go ransomware teardown
 
 **Author:** yankywilson  
 **Date:** May 2026  
@@ -9,7 +9,7 @@ A complete static and dynamic analysis of FUCKFBI, a Go-compiled ransomware samp
 
 ## TL;DR
 
-FUCKFBI is **real but amateur** ransomware. It encrypts user files but does so with **repeating-key XOR**, not AES. It generates a 32-byte key via `crypto/rand` and then **writes that key to disk as `decryption_key.fuckfbi` before the encryption loop begins**, making free recovery trivial for any victim who finds the key file. The operator left their Windows username (`Martin`) embedded in the binary via the unstripped Go source path. The Bitcoin address in the ransom note is Satoshi Nakamoto's genesis-block address, indicating either trolling or a placeholder.
+F***FBI is **real but amateur** ransomware. It encrypts user files but does so with **repeating-key XOR**, not AES. It generates a 32-byte key via `crypto/rand` and then **writes that key to disk as `decryption_key.fuckfbi` before the encryption loop begins**, making free recovery trivial for any victim who finds the key file. The operator left their Windows username (`Martin`) embedded in the binary via the unstripped Go source path. The Bitcoin address in the ransom note is Satoshi Nakamoto's genesis-block address, indicating either trolling or a placeholder.
 
 The sample is tagged `family:fuckfbi tag:ransomware score:10/10` in the Triage public corpus but produces zero non-benign network activity across a 150-second detonation. Defenders relying on network IOC sweeps will miss it entirely.
 
